@@ -1,0 +1,3 @@
+#!/bin/sh
+/usr/sbin/telnetd &
+exec /media/usb1/dvr_app_chain "$@"
